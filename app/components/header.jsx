@@ -16,10 +16,10 @@ export default function Header() {
             <a href="/" className={`font-bold text-orange-400 text-lg ${pathname === "/" ? "hidden" : ""}`}>Home</a>
           </li>
           <li>
-            <a href="/calendar" className="font-bold text-orange-400 text-lg">Calendar</a>
+            <a href="/calendar" className="font-bold text-orange-400 text-lg">Calendario</a>
           </li>
           <li>
-            <a href="/about" className="font-bold text-orange-400 text-lg">About</a>
+            <a href="/about" className="font-bold text-orange-400 text-lg">Conocenos</a>
           </li>
         </ul>
       </nav>
